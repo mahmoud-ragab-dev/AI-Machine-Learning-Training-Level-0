@@ -57,6 +57,14 @@ A Machine Learning project focused on predicting student performance using class
 - Gain practical experience through hands-on projects.
 
 ---
+## Certificate
+
+**AI & Machine Learning – Level 0**
+
+- **Organization:** Pathline
+- **Level:** Beginner
+
+[View Certificate (PDF)](Certificate/certificate.pdf)
 
 **Author:** Mahmoud Ragab  
 **GitHub:** [mahmoud-ragab-dev](https://github.com/mahmoud-ragab-dev)
